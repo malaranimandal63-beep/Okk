@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#090b22">
+<title>For Riya ✦</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#07091b;color:#fff;font-family:Georgia,"Times New Roman",serif}
+button{font:inherit}
+#app{position:relative;width:100%;height:100%;overflow:hidden;background:linear-gradient(#07102d 0%,#1b2450 52%,#b77791 100%)}
+.sky{position:absolute;inset:0;overflow:hidden}
+.moon{position:absolute;width:92px;height:92px;border-radius:50%;right:12%;top:10%;background:#fff8dc;box-shadow:0 0 35px #fff3bd,0 0 90px rgba(255,240,190,.35)}
+.cloud{position:absolute;height:42px;width:170px;border-radius:50px;background:rgba(255,255,255,.08);filter:blur(3px);animation:cloud 28s linear infinite}
+.cloud:before,.cloud:after{content:"";position:absolute;border-radius:50%;background:inherit}
+.cloud:before{width:75px;height:75px;left:22px;bottom:3px}
+.cloud:after{width:58px;height:58px;right:25px;bottom:0}
+.c1{top:18%;left:-200px}.c2{top:33%;left:-300px;animation-duration:40s;animation-delay:-15s;transform:scale(.7)}
+@keyframes cloud{to{left:110%}}
+.stars{position:absolute;inset:0}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:twinkle 1.8s infinite alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.45)}}
+
+.scene{position:absolute;inset:0;display:grid;place-items:center;transition:opacity 1.2s,transform 1.2s}
+.scene.hidden{opacity:0;pointer-events:none;transform:scale(1.08)}
+.center{position:relative;z-index:5;text-align:center;width:min(92%,520px)}
+.eyebrow{letter-spacing:5px;font-size:11px;text-transform:uppercase;color:#f8dce7}
+h1{font-size:clamp(42px,12vw,78px);line-height:.95;margin:12px 0;color:#fff8ef;text-shadow:0 4px 25px rgba(0,0,0,.45)}
+.sub{font-size:16px;line-height:1.7;color:#f8e9ef}
+.glowbtn{margin-top:25px;padding:15px 28px;border:1px solid rgba(255,255,255,.45);border-radius:999px;color:#fff;background:rgba(255,255,255,.1);backdrop-filter:blur(12px);box-shadow:0 0 30px rgba(255,180,210,.2);cursor:pointer;transition:.3s}
+.glowbtn:hover{transform:translateY(-2px) scale(1.03);background:rgba(255,255,255,.18)}
+
+.tree{position:absolute;left:-5%;bottom:-2%;width:42%;height:66%;z-index:3}
+.trunk{position:absolute;left:45%;bottom:0;width:13%;height:80%;background:linear-gradient(90deg,#211522,#563745,#1b1220);border-radius:55% 45% 10% 10%;transform:rotate(6deg)}
+.branch{position:absolute;background:#2a1825;border-radius:99px;transform-origin:left center}
+.b1{width:80%;height:18px;left:43%;top:18%;transform:rotate(-28deg)} .b2{width:70%;height:15px;left:40%;top:34%;transform:rotate(25deg)} .b3{width:58%;height:12px;left:42%;top:10%;transform:rotate(-52deg)}
+.bloom{position:absolute;width:120px;height:80px;border-radius:50%;background:radial-gradient(circle,#ffdbe9 0 12%,transparent 13%),radial-gradient(circle,#f5b9d0 0 18%,transparent 19%);background-size:35px 30px;filter:drop-shadow(0 0 10px rgba(255,190,220,.35));opacity:.8}
+.bl1{left:0;top:7%}.bl2{left:45%;top:0;transform:scale(.8)}.bl3{left:15%;top:30%;transform:scale(.7)}
+
+.girl{position:absolute;right:18%;bottom:8%;width:90px;height:210px;z-index:4;filter:drop-shadow(0 0 18px rgba(255,170,205,.18))}
+.ghead{position:absolute;width:48px;height:52px;border-radius:50%;left:21px;top:0;background:#f2c4b5}
+.ghead:before{content:"";position:absolute;inset:-5px -3px 24px;background:#24182e;border-radius:55% 55% 35% 35%}
+.gbody{position:absolute;left:10px;top:50px;width:70px;height:125px;background:linear-gradient(100deg,#17233f,#4e426e);clip-path:polygon(35% 0,65% 0,100% 100%,0 100%)}
+.gskirt{position:absolute;left:0;bottom:0;width:90px;height:62px;background:#18233e;clip-path:polygon(28% 0,72% 0,100% 100%,0 100%)}
+.arm{position:absolute;width:13px;height:75px;background:#e6b7aa;border-radius:20px;top:65px}
+.a1{left:7px;transform:rotate(13deg)}.a2{right:5px;transform:rotate(-13deg)}
+@keyframes breathe{50%{transform:translateY(-3px)}} .girl{animation:breathe 3s ease-in-out infinite}
+
+.fireflies{position:absolute;inset:0;z-index:4}
+.fly{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffe9a5;box-shadow:0 0 14px 5px rgba(255,225,130,.5);animation:fly 4s ease-in-out infinite}
+@keyframes fly{50%{transform:translate(25px,-35px);opacity:.25}}
+
+#story2{background:radial-gradient(circle at 50% 40%,rgba(255,200,220,.12),transparent 35%)}
+.envelope{width:180px;height:125px;margin:0 auto;position:relative;cursor:pointer;filter:drop-shadow(0 0 25px rgba(255,180,210,.35));animation:float 3s ease-in-out infinite}
+.envback{position:absolute;inset:0;background:#f3d8d9;border-radius:8px}
+.flap{position:absolute;left:0;top:0;width:0;height:0;border-left:90px solid transparent;border-right:90px solid transparent;border-top:65px solid #c88b9c;z-index:2;transform-origin:top;transition:.8s}
+.letter{position:absolute;left:12px;right:12px;bottom:8px;height:98px;background:#fff7ed;color:#734e5a;border-radius:4px;display:grid;place-items:center;font-size:22px;z-index:1;transition:.8s}
+.envelope.open .flap{transform:rotateX(180deg)}
+.envelope.open .letter{transform:translateY(-55px)}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+#story3{background:linear-gradient(180deg,#10164a,#2b1c4d 60%,#b55e77)}
+.finalbox{width:min(92%,560px);padding:25px;text-align:center}
+.finalbox h2{font-size:clamp(40px,11vw,72px);margin:10px 0;color:#fff0f5;text-shadow:0 0 30px rgba(255,170,205,.4)}
+.finalmsg{font-size:17px;line-height:1.9;color:#ffeaf1;max-width:480px;margin:auto}
+.name{color:#ffd0df}
+#skyline{position:absolute;bottom:0;left:0;width:100%;height:24%;background:#0a0d21;clip-path:polygon(0 70%,8% 62%,15% 75%,23% 55%,31% 74%,38% 63%,46% 78%,54% 60%,62% 75%,70% 50%,78% 74%,86% 58%,94% 73%,100% 62%,100% 100%,0 100%)}
+.petal{position:absolute;z-index:8;width:11px;height:17px;background:#ffc5d8;border-radius:80% 20% 80% 20%;opacity:.85;animation:petal linear forwards;pointer-events:none}
+@keyframes petal{from{transform:translateY(-30px) rotate(0);opacity:0}10%{opacity:.9}to{transform:translateY(110vh) translateX(var(--drift)) rotate(600deg);opacity:0}}
+.heart{position:absolute;z-index:20;pointer-events:none;font-size:20px;animation:heart 1.4s ease-out forwards}
+@keyframes heart{to{transform:translate(var(--x),var(--y)) scale(1.5);opacity:0}}
+.progress{position:absolute;z-index:30;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:7px}
+.dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35)}.dot.active{background:#fff;box-shadow:0 0 10px #fff}
+.music{position:fixed;z-index:50;right:14px;top:14px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.15);color:#fff;border-radius:50%;width:38px;height:38px;cursor:pointer}
+.note{font-size:12px;opacity:.7;margin-top:18px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="sky">
+    <div class="moon"></div><div class="cloud c1"></div><div class="cloud c2"></div>
+    <div class="stars" id="stars"></div>
+    <div class="fireflies" id="fireflies"></div>
+  </div>
+
+  <button class="music" id="musicBtn" aria-label="music">♪</button>
+
+  <section class="scene" id="story1">
+    <div class="tree">
+      <div class="trunk"></div><div class="branch b1"></div><div class="branch b2"></div><div class="branch b3"></div>
+      <div class="bloom bl1"></div><div class="bloom bl2"></div><div class="bloom bl3"></div>
+    </div>
+    <div class="girl"><div class="ghead"></div><div class="gbody"></div><div class="gskirt"></div><div class="arm a1"></div><div class="arm a2"></div></div>
+    <div class="center">
+      <div class="eyebrow">Tonight, a little story begins...</div>
+      <h1>For <span class="name">Riya</span> ✦</h1>
+      <p class="sub">Somewhere between the moonlight and the falling petals,<br>there is a surprise waiting for you.</p>
+      <button class="glowbtn" id="enter">Tap to enter the story ✨</button>
+    </div>
+  </section>
+
+  <section class="scene hidden" id="story2">
+    <div class="center">
+      <div class="eyebrow">A message from another little universe</div>
+      <h1 style="font-size:clamp(30px,8vw,55px)">One envelope.<br>One very special girl.</h1>
+      <div class="envelope" id="envelope">
+        <div class="envback"></div><div class="letter">For Riya 💌</div><div class="flap"></div>
+      </div>
+      <p class="sub" id="envHint">Tap the envelope...</p>
+    </div>
+  </section>
+
+  <section class="scene hidden" id="story3">
+    <div id="skyline"></div>
+    <div class="finalbox">
+      <div class="eyebrow">THE FINAL SCENE</div>
+      <h2>Happy Birthday,<br><span class="name">Riya ❤️</span></h2>
+      <p class="finalmsg">
+        If this were an anime, I'd choose you as my favorite character
+        in every episode. 🌸<br><br>
+        I hope this year brings you tiny magical moments,
+        huge reasons to smile, beautiful dreams, and someone
+        who always reminds you how special you are.<br><br>
+        <b>Tonight, the stars are celebrating you. ✨</b>
+      </p>
+      <p class="note">Made especially for Riya • with a little bit of moonlight</p>
+    </div>
+  </section>
+
+  <div class="progress"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const scenes=[$("#story1"),$("#story2"),$("#story3")];
+const dots=[...document.querySelectorAll(".dot")];
+let current=0;
+
+for(let i=0;i<70;i++){
+  const s=document.createElement("div");s.className="star";
+  s.style.left=Math.random()*100+"%";s.style.top=Math.random()*62+"%";
+  s.style.animationDelay=Math.random()*3+"s";s.style.opacity=.25+Math.random()*.7;
+  $("#stars").appendChild(s);
+}
+for(let i=0;i<18;i++){
+  const f=document.createElement("div");f.className="fly";
+  f.style.left=Math.random()*100+"%";f.style.top=(35+Math.random()*55)+"%";
+  f.style.animationDelay=Math.random()*4+"s";$("#fireflies").appendChild(f);
+}
+
+function show(n){
+  scenes.forEach((s,i)=>s.classList.toggle("hidden",i!==n));
+  dots.forEach((d,i)=>d.classList.toggle("active",i===n));
+  current=n;
+  if(n===2) fireworks();
+}
+function petals(){
+  for(let i=0;i<4;i++){
+    const p=document.createElement("div");p.className="petal";
+    p.style.left=Math.random()*100+"%";
+    p.style.setProperty("--drift",(Math.random()*160-80)+"px");
+    p.style.animationDuration=(5+Math.random()*5)+"s";
+    document.body.appendChild(p);setTimeout(()=>p.remove(),11000);
+  }
+}
+setInterval(petals,450);
+
+function hearts(){
+  for(let i=0;i<28;i++)setTimeout(()=>{
+    const h=document.createElement("div");h.className="heart";h.textContent=Math.random()>.3?"❤️":"✨";
+    h.style.left="50%";h.style.top="55%";
+    h.style.setProperty("--x",(Math.random()*520-260)+"px");
+    h.style.setProperty("--y",(Math.random()*500-300)+"px");
+    document.body.appendChild(h);setTimeout(()=>h.remove(),1500);
+  },i*45);
+}
+function fireworks(){
+  hearts();
+  setTimeout(hearts,1000);
+}
+
+$("#enter").onclick=()=>{show(1);setTimeout(()=>petals(),300)};
+$("#envelope").onclick=()=>{
+  $("#envelope").classList.add("open");
+  $("#envHint").textContent="One more little surprise... ❤️";
+  setTimeout(()=>show(2),1800);
+};
+
+/* Optional gentle WebAudio ambience: no external file required */
+let audioCtx=null, playing=false, timer=null;
+function startMusic(){
+  if(audioCtx)return;
+  audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+  const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23];
+  let k=0;
+  function note(){
+    if(!playing)return;
+    const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+    o.type="sine";o.frequency.value=notes[k++%notes.length];
+    g.gain.setValueAtTime(.0001,audioCtx.currentTime);
+    g.gain.exponentialRampToValueAtTime(.035,audioCtx.currentTime+.08);
+    g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+1.8);
+    o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+1.9);
+    timer=setTimeout(note,900);
+  }
+  note();
+}
+$("#musicBtn").onclick=()=>{
+  playing=!playing;
+  $("#musicBtn").textContent=playing?"♫":"♪";
+  if(playing){if(!audioCtx)startMusic();else {audioCtx.resume(); if(!timer)startMusic()}}
+  else if(audioCtx){audioCtx.suspend();clearTimeout(timer);timer=null}
+};
+</script>
+</body>
+</html>
